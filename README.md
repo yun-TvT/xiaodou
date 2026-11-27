@@ -2,6 +2,10 @@
 
 Xposed/LSPosed 模块，自动保存**小豆**（豆包旗下个人助理 App）代为拨打的电话录音与逐句转写。
 
+### [⬇ 下载 APK（最新版 v8.0）](https://github.com/yun-TvT/xiaodou/releases/latest)
+
+> 仓库里是源码，**安装包在 Releases 页面**。点上面链接 → `Assets` → `xiaodou-callsaver-v8.0.apk`
+
 | | |
 |---|---|
 | 作用域 | `com.larus.doubaom`（小豆，与豆包 `com.larus.nova` 是两个独立 App） |
