@@ -1,0 +1,21 @@
+# 构建产物
+build/
+*.apk
+*.idsig
+*.dex
+*.class
+
+# 签名与密钥（绝不入库）
+*.keystore
+*.jks
+*.p12
+
+# 编辑器
+.idea/
+.vscode/
+*.iml
+.DS_Store
+
+# 临时文件
+*.log
+*.tmp

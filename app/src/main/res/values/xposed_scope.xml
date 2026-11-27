@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 只挂小豆。豆包由另一个模块「豆包语音录制」负责，两者互不干扰。 -->
+    <string-array name="xposed_scope">
+        <item>com.larus.doubaom</item>
+    </string-array>
+</resources>
